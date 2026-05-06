@@ -1,0 +1,48 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="1200" y1="0" x2="0" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7ED"/>
+      <stop offset="0.5" stop-color="#FFEDD5"/>
+      <stop offset="1" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <radialGradient id="blob1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(870 170) rotate(128) scale(380 320)">
+      <stop stop-color="#FB7185" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#FB7185" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(380 560) rotate(18) scale(420 360)">
+      <stop stop-color="#F97316" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="0" y="0" width="1200" height="800" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#FB923C" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="48" fill="url(#bg)"/>
+  <rect width="1200" height="800" rx="48" fill="url(#blob1)"/>
+  <rect width="1200" height="800" rx="48" fill="url(#blob2)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="210" y="155" width="780" height="490" rx="44" fill="white" fill-opacity="0.70"/>
+    <rect x="210" y="155" width="780" height="490" rx="44" stroke="#FDBA74" stroke-opacity="0.55" stroke-width="2"/>
+  </g>
+
+  <g opacity="0.95">
+    <circle cx="375" cy="390" r="140" fill="#F97316" fill-opacity="0.10"/>
+    <circle cx="830" cy="390" r="140" fill="#FB7185" fill-opacity="0.10"/>
+    <circle cx="602" cy="360" r="190" fill="#F59E0B" fill-opacity="0.08"/>
+  </g>
+
+  <g>
+    <rect x="360" y="270" width="480" height="250" rx="40" fill="#111827" fill-opacity="0.05"/>
+    <rect x="360" y="270" width="480" height="250" rx="40" stroke="#F97316" stroke-opacity="0.25" stroke-width="2"/>
+    <path d="M415 340C470 300 540 290 600 330C660 370 730 360 785 320" stroke="#F97316" stroke-opacity="0.75" stroke-width="8" stroke-linecap="round"/>
+    <path d="M435 420C500 390 565 395 610 430C655 465 720 470 765 430" stroke="#FB7185" stroke-opacity="0.70" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <text x="252" y="222" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="22" font-weight="700" fill="#9A3412" opacity="0.9">Fresh • Hot • Homestyle</text>
+    <text x="252" y="260" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="44" font-weight="800" fill="#111827">🍱 Daily Thali Delivery</text>
+  </g>
+</svg>
+

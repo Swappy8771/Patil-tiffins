@@ -1,0 +1,46 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFF6FF"/>
+      <stop offset="0.55" stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#F0FDFA"/>
+    </linearGradient>
+    <radialGradient id="blob1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 190) rotate(110) scale(420 340)">
+      <stop stop-color="#0EA5E9" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(910 580) rotate(20) scale(460 360)">
+      <stop stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="0" y="0" width="1200" height="800" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#0EA5E9" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="48" fill="url(#bg)"/>
+  <rect width="1200" height="800" rx="48" fill="url(#blob1)"/>
+  <rect width="1200" height="800" rx="48" fill="url(#blob2)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="150" y="165" width="900" height="470" rx="44" fill="white" fill-opacity="0.70"/>
+    <rect x="150" y="165" width="900" height="470" rx="44" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2"/>
+  </g>
+
+  <g>
+    <rect x="240" y="270" width="720" height="260" rx="44" fill="#111827" fill-opacity="0.04"/>
+    <rect x="240" y="270" width="720" height="260" rx="44" stroke="#0EA5E9" stroke-opacity="0.22" stroke-width="2"/>
+    <circle cx="430" cy="400" r="78" fill="#0EA5E9" fill-opacity="0.10"/>
+    <circle cx="600" cy="400" r="78" fill="#10B981" fill-opacity="0.10"/>
+    <circle cx="770" cy="400" r="78" fill="#06B6D4" fill-opacity="0.10"/>
+    <text x="385" y="418" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="52" font-weight="800" fill="#0F172A">🥗</text>
+    <text x="555" y="418" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="52" font-weight="800" fill="#0F172A">🫓</text>
+    <text x="725" y="418" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="52" font-weight="800" fill="#0F172A">🍚</text>
+  </g>
+
+  <g>
+    <text x="192" y="232" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="22" font-weight="700" fill="#0F172A" opacity="0.65">Balanced • Nutritious • Clean</text>
+    <text x="192" y="270" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="44" font-weight="800" fill="#0F172A">🌿 Healthy, homely meals</text>
+  </g>
+</svg>
+

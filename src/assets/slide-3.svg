@@ -1,0 +1,44 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="1200" y1="0" x2="0" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FAF5FF"/>
+      <stop offset="0.55" stop-color="#FCE7F3"/>
+      <stop offset="1" stop-color="#FFF7ED"/>
+    </linearGradient>
+    <radialGradient id="blob1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(900 210) rotate(120) scale(430 350)">
+      <stop stop-color="#A855F7" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 620) rotate(10) scale(480 360)">
+      <stop stop-color="#F97316" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="0" y="0" width="1200" height="800" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#A855F7" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="48" fill="url(#bg)"/>
+  <rect width="1200" height="800" rx="48" fill="url(#blob1)"/>
+  <rect width="1200" height="800" rx="48" fill="url(#blob2)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="190" y="160" width="820" height="480" rx="44" fill="white" fill-opacity="0.72"/>
+    <rect x="190" y="160" width="820" height="480" rx="44" stroke="#E879F9" stroke-opacity="0.35" stroke-width="2"/>
+  </g>
+
+  <g>
+    <path d="M360 500C360 420 430 360 515 360H685C770 360 840 420 840 500V520C840 560 810 590 770 590H430C390 590 360 560 360 520V500Z" fill="#111827" fill-opacity="0.05"/>
+    <path d="M420 365C460 305 520 270 600 270C680 270 740 305 780 365" stroke="#A855F7" stroke-opacity="0.55" stroke-width="10" stroke-linecap="round"/>
+    <path d="M410 515C470 470 540 450 600 468C660 486 730 480 790 445" stroke="#F97316" stroke-opacity="0.55" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="480" cy="470" r="8" fill="#A855F7" fill-opacity="0.70"/>
+    <circle cx="600" cy="450" r="8" fill="#F97316" fill-opacity="0.70"/>
+    <circle cx="720" cy="470" r="8" fill="#EC4899" fill-opacity="0.60"/>
+  </g>
+
+  <g>
+    <text x="232" y="228" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="22" font-weight="700" fill="#111827" opacity="0.60">Reliable • Fast • Friendly</text>
+    <text x="232" y="266" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="44" font-weight="800" fill="#111827">🚴 On-time doorstep delivery</text>
+  </g>
+</svg>
+
